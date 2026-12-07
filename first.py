@@ -1,0 +1,6 @@
+name=str(input("enter your name:"))
+print("your name is:",name)
+print(type(name))
+print("the length is:",len(name))
+print(name[2])
+print(name[1:4])
